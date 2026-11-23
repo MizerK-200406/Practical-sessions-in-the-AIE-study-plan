@@ -1,0 +1,27 @@
+[project]
+name = "nn-gpt"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "MizerK-200406", email = "longhjklzxcvbnm@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "graphviz>=0.21",
+    "pytest>=9.2.0",
+    "torch>=2.15.0",
+]
+
+[project.scripts]
+nn-gpt = "nn_gpt:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
